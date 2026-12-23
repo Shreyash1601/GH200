@@ -1,0 +1,20 @@
+name: intro1
+on: push
+
+
+jobs:
+    echo-hello:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Say Hi
+              run: echo "Hello Shreyash!"
+            
+    echo-goodbye:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Say Bye
+              run: |
+               echo "Goodbye Shreyash!"
+               exit 1
+            - name: Say Goodbye
+              run: echo "Goodbye Shreyash!"
