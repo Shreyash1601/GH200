@@ -1,0 +1,16 @@
+name: Checking the conigured runner
+
+on: push
+
+jobs:
+    ubuntu-runner:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check the runner name
+              run: echo "The runner name is $RUNNER_OS and the runner architecture is $RUNNER_ARCH"
+    
+    windows-runner:
+        runs-on: windows-latest
+        steps:
+            - name: Check the runner name
+              run: echo "The runner name is $RUNNER_OS and the runner architecture is $RUNNER_ARCH"
