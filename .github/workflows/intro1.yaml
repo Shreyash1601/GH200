@@ -15,6 +15,6 @@ jobs:
             - name: Say Bye
               run: |
                echo "Goodbye Shreyash!"
-               exit 1
+               exit 0
             - name: Say Goodbye
-              run: echo "Goodbye Shreyash!"
+              run: echo "Goodbye Shreyash 2!"
