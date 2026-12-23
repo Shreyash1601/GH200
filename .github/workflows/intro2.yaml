@@ -1,0 +1,16 @@
+name: intro2
+
+on: 
+ push:
+ pull_request:
+ workflow_dispatch:
+ schedule:
+    - cron : "*/5 * * * "
+    
+
+jobs:
+    echo:
+        runs-on: ubuntu-latest
+        steps:
+          - name: 
+            run : echo "Event triggered because of ${{github.event_name}}"
